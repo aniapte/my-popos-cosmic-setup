@@ -1,0 +1,32 @@
+diff --git a/Cargo.lock b/Cargo.lock
+index 74051f6..dd983f4 100644
+--- a/Cargo.lock
++++ b/Cargo.lock
+@@ -1383,6 +1383,27 @@ dependencies = [
+  "zbus 5.12.0",
+ ]
+ 
++[[package]]
++name = "cosmic-applet-timeUTC"
++version = "1.0.0"
++dependencies = [
++ "chrono",
++ "chrono-tz",
++ "cosmic-applets-config",
++ "i18n-embed",
++ "i18n-embed-fl",
++ "icu",
++ "libcosmic",
++ "logind-zbus",
++ "rust-embed",
++ "timedate-zbus",
++ "tokio",
++ "tracing",
++ "tracing-log",
++ "tracing-subscriber",
++ "zbus 5.12.0",
++]
++
+ [[package]]
+ name = "cosmic-applet-workspaces"
+ version = "1.0.0"

@@ -1,0 +1,21 @@
+diff --git a/src/window.rs b/src/window.rs
+index 1998d25..bf597b6 100644
+--- a/src/window.rs
++++ b/src/window.rs
+@@ -99,13 +99,12 @@ impl cosmic::Application for Window {
+     }
+ 
+     fn update(&mut self, message: Message) -> cosmic::iced::Task<app::Message<Self::Message>> {
+-        if let Message::Tick = message {
+-            self.update_speeds();
+-        }
++        let Message::Tick = message;
++        self.update_speeds();
+         cosmic::iced::Task::none()
+     }
+ 
+-    fn view(&self) -> Element<Message> {
++    fn view(&self) -> Element<'_, Message> {
+         let horizontal = matches!(
+             self.core.applet.anchor,
+             PanelAnchor::Top | PanelAnchor::Bottom

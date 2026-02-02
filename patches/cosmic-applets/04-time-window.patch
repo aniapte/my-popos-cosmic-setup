@@ -1,0 +1,31 @@
+diff --git a/cosmic-applet-time/src/window.rs b/cosmic-applet-time/src/window.rs
+index d37f99f..c74f375 100644
+--- a/cosmic-applet-time/src/window.rs
++++ b/cosmic-applet-time/src/window.rs
+@@ -199,7 +199,7 @@ impl Window {
+             });
+ 
+             if self.config.show_date_in_top_panel {
+-                let formatted_date = DateTimeFormatter::try_new(prefs, fieldsets::MD::medium())
++                let formatted_date = DateTimeFormatter::try_new(prefs, fieldsets::YMD::medium())
+                     .unwrap()
+                     .format(&datetime)
+                     .to_string();
+@@ -262,7 +262,7 @@ impl Window {
+ 
+             if self.config.show_date_in_top_panel {
+                 if self.config.show_weekday {
+-                    let mut fs = fieldsets::MDET::medium();
++                    let mut fs = fieldsets::YMDET::medium();
+                     if !self.config.show_seconds {
+                         fs = fs.with_time_precision(TimePrecision::Minute);
+                     }
+@@ -271,7 +271,7 @@ impl Window {
+                         .format(&datetime)
+                         .to_string()
+                 } else {
+-                    let mut fs = fieldsets::MDT::medium();
++                    let mut fs = fieldsets::YMDT::medium();
+                     if !self.config.show_seconds {
+                         fs = fs.with_time_precision(TimePrecision::Minute);
+                     }

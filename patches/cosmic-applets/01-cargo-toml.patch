@@ -1,0 +1,12 @@
+diff --git a/Cargo.toml b/Cargo.toml
+index f09b9b1..68a7b8e 100644
+--- a/Cargo.toml
++++ b/Cargo.toml
+@@ -14,6 +14,7 @@ members = [
+     "cosmic-applet-status-area",
+     "cosmic-applet-tiling",
+     "cosmic-applet-time",
++    "cosmic-applet-timeUTC",
+     "cosmic-applet-workspaces",
+     "cosmic-panel-button",
+     "cosmic-applet-input-sources",
